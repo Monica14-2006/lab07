@@ -1,3 +1,4 @@
 this is my first version project
 added features
 bugfix
+finalised features added
